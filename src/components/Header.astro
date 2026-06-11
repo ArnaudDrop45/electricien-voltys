@@ -1,0 +1,105 @@
+---
+---
+<header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200/50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-2 group">
+      <div class="w-10 h-10 rounded-xl bg-[#0a3622] flex items-center justify-center text-amber-400 shadow-md group-hover:scale-105 transition-transform">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+          <path fill-rule="evenodd" d="M14.615 1.595a.75.75 0 0 1 .359.852L12.972 9.75h7.278a.75.75 0 0 1 .548 1.262l-10.5 11.25a.75.75 0 0 1-1.272-.71l1.992-7.302H3.75a.75.75 0 0 1-.548-1.262l10.5-11.25a.75.75 0 0 1 .913-.143Z" clip-rule="evenodd" />
+        </svg>
+      </div>
+      <span class="text-2xl font-extrabold tracking-tight text-[#0a3622]">Voltys</span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="#services" class="text-sm font-semibold text-slate-600 hover:text-[#0a3622] transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-amber-400 hover:after:w-full after:transition-all">Services</a>
+      <a href="#garanties" class="text-sm font-semibold text-slate-600 hover:text-[#0a3622] transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-amber-400 hover:after:w-full after:transition-all">Garanties</a>
+      <a href="#a-propos" class="text-sm font-semibold text-slate-600 hover:text-[#0a3622] transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-amber-400 hover:after:w-full after:transition-all">À propos</a>
+      <a href="#tarifs" class="text-sm font-semibold text-slate-600 hover:text-[#0a3622] transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-amber-400 hover:after:w-full after:transition-all">Tarifs</a>
+      <a href="#realisations" class="text-sm font-semibold text-slate-600 hover:text-[#0a3622] transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-amber-400 hover:after:w-full after:transition-all">Projets</a>
+      <a href="#faq" class="text-sm font-semibold text-slate-600 hover:text-[#0a3622] transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-amber-400 hover:after:w-full after:transition-all">FAQ</a>
+    </nav>
+
+    <!-- Right Actions (Desktop) -->
+    <div class="hidden md:flex items-center gap-6">
+      <a href="tel:0184608322" class="flex items-center gap-2 text-sm font-bold text-slate-700 hover:text-[#0a3622] transition-colors">
+        <div class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-[#0a3622]">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.387a12.017 12.017 0 0 1-5.908-5.908c-.44-.44-.275-.928.1-.1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+          </svg>
+        </div>
+        <span>01 84 60 83 22</span>
+      </a>
+      <a href="#contact" class="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold text-sm shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all">
+        Devis Gratuit
+      </a>
+    </div>
+
+    <!-- Burger Menu Button (Mobile) -->
+    <button id="menu-btn" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 hover:text-[#0a3622] focus:outline-none transition-colors" aria-label="Toggle Menu">
+      <svg id="menu-icon-hamburger" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+      </svg>
+      <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6 hidden">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu Drawer -->
+  <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full bg-white border-b border-slate-200/80 shadow-xl transition-all duration-300">
+    <div class="px-4 pt-4 pb-6 space-y-3">
+      <a href="#services" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0a3622] transition-all">Nos Services</a>
+      <a href="#garanties" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0a3622] transition-all">Nos Garanties</a>
+      <a href="#a-propos" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0a3622] transition-all">À Propos</a>
+      <a href="#tarifs" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0a3622] transition-all">Tarifs & Offres</a>
+      <a href="#realisations" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0a3622] transition-all">Nos Projets</a>
+      <a href="#faq" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0a3622] transition-all">Questions Fréquentes</a>
+      
+      <div class="pt-4 border-t border-slate-100 flex flex-col gap-3">
+        <a href="tel:0184608322" class="flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-50 text-slate-800 font-bold border border-slate-200">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-[#0a3622]">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.387a12.017 12.017 0 0 1-5.908-5.908c-.44-.44-.275-.928.1-.1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+          </svg>
+          Appeler le 01 84 60 83 22
+        </a>
+        <a href="#contact" class="mobile-link block text-center px-4 py-3 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold shadow-md">
+          Demander un Devis Gratuit
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const hamIcon = document.getElementById('menu-icon-hamburger');
+  const closeIcon = document.getElementById('menu-icon-close');
+  const mobileLinks = document.querySelectorAll('.mobile-link');
+
+  if (menuBtn && mobileMenu && hamIcon && closeIcon) {
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        hamIcon.classList.add('hidden');
+        closeIcon.classList.remove('hidden');
+      } else {
+        mobileMenu.classList.add('hidden');
+        hamIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      }
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        hamIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      });
+    });
+  }
+</script>
